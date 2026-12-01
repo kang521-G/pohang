@@ -1,0 +1,196 @@
+* {
+  box-sizing:border-box
+}
+
+body {
+  margin:0;
+  background:#eff8f6;
+  color:#12343a;
+  font:1rem/1.65 system-ui,'Apple SD Gothic Neo',sans-serif
+}
+
+header,main,footer {
+  max-width:960px;
+  margin:auto;
+  padding:1rem clamp(1rem,4vw,2rem)
+}
+
+header {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+  flex-wrap:wrap
+}
+
+nav {
+  display:flex;
+  gap:.35rem;
+  flex-wrap:wrap
+}
+
+a {
+  color:#075b55
+}
+
+nav a,button,.cta {
+  display:inline-block;
+  padding:.55rem .85rem;
+  border-radius:.6rem;
+  font:inherit
+}
+
+nav [aria-current],button,.cta {
+  background:#075b55;
+  color:white;
+  border:0;
+  text-decoration:none;
+  cursor:pointer
+}
+
+h1,h2,h3,p {
+  margin:0 0 .65rem
+}
+
+h2 {
+  font-size:clamp(1.8rem,5vw,3.6rem);
+  line-height:1.12
+}
+
+h2:focus {
+  outline:none
+}
+
+.hero {
+  background:#103d4a;
+  color:white;
+  border-radius:1.4rem;
+  overflow:hidden;
+  display:grid;
+  align-items:center
+}
+
+.hero div,.card {
+  padding:1.35rem
+}
+
+.hero svg,.art svg,dialog svg {
+  width:100%;
+  height:auto;
+  display:block
+}
+
+.eyebrow {
+  font-size:.8rem;
+  letter-spacing:.14em;
+  font-weight:bold
+}
+
+.hero .cta {
+  background:#a8e7da;
+  color:#103d4a
+}
+
+.grid {
+  display:grid;
+  gap:1rem;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));
+  margin-top:1rem
+}
+
+.card,details {
+  background:white;
+  border:1px solid #c3dfdb;
+  border-radius:1rem
+}
+
+details {
+  padding:1rem;
+  margin:.7rem 0
+}
+
+summary {
+  cursor:pointer;
+  font-weight:bold
+}
+
+details p {
+  margin:.7rem 0 0
+}
+
+.art {
+  padding:0;
+  overflow:hidden;
+  text-align:left;
+  width:100%
+}
+
+.art span {
+  display:block;
+  padding:.65rem 1rem
+}
+
+dialog {
+  width:min(90%,650px);
+  border:0;
+  border-radius:1rem;
+  color:#12343a
+}
+
+dialog::backdrop {
+  background:#061b20bf
+}
+
+dialog form {
+  text-align:right;
+  margin-bottom:.6rem
+}
+
+footer {
+  font-size:.88rem
+}
+
+audio {
+  width:min(100%,420px)
+}
+
+@media (min-width: 650px) {
+  .hero {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+
+.scene-photo {
+  display:block;
+  width:100%;
+  height:auto
+}
+
+.art .scene-photo {
+  aspect-ratio:3/2;
+  object-fit:cover
+}
+
+dialog .scene-photo {
+  max-height:65vh;
+  object-fit:contain
+}
+
+.credit {
+  font-size:.85rem;
+  margin-top:.65rem
+}
+
+.home-note {
+  margin-top: 1rem;
+}
+
+ol {
+  margin: 0;
+  padding-left: 1.4rem;
+}
+
+li + li {
+  margin-top: .45rem;
+}
